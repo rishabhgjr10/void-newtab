@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "VOID \u2014 Minimal New Tab",
+  "version": "1.0.0",
+  "description": "A personal, local-first new tab dashboard with an orange signal aesthetic.",
+  "chrome_url_overrides": {
+    "newtab": "index.html"
+  },
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "https://api.open-meteo.com/*",
+    "https://geocoding-api.open-meteo.com/*"
+  ]
+}
