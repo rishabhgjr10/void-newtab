@@ -1,10 +1,23 @@
 {
   "manifest_version": 3,
-  "name": "VOID \u2014 Minimal New Tab",
-  "version": "1.0.0",
-  "description": "A personal, local-first new tab dashboard with an orange signal aesthetic.",
+  "name": "VOID — Minimal New Tab",
+  "version": "1.1.0",
+  "description": "A local-first new tab dashboard: command palette, focus timer, tasks, weather and shortcuts.",
   "chrome_url_overrides": {
     "newtab": "index.html"
+  },
+  "icons": {
+    "16": "void.svg",
+    "48": "void.svg",
+    "128": "void.svg"
+  },
+  "action": {
+    "default_title": "VOID",
+    "default_icon": {
+      "16": "void.svg",
+      "48": "void.svg",
+      "128": "void.svg"
+    }
   },
   "permissions": [
     "storage"
